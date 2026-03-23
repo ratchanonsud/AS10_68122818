@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style-type: none;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+/* ================= HEADER ================= */
+#headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+#logo img {
+  max-width: 100%;
+  height: auto;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #a17c5e;
+}
+
+.button {
+  background-color: #dcb12f;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* ================= SLIDER ================= */
+#slider {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.carousel-item {
+  height: 500px;
+  position: relative;
+}
+
+/* ภาพพื้นหลัง */
+.carousel-image-1 {
+  background: url('images/pic13.jpg') center/cover;
+}
+
+.carousel-image-2 {
+  background: url('images/pic12.jpg') center/cover;
+}
+
+.carousel-image-3 {
+  background: url('images/pic09.jpg') center/cover;
+}
+
+/* overlay มืด */
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  top: 0;
+  left: 0;
+}
+
+/* ข้อความกลาง */
+.carousel-caption {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-caption h1 {
+  color: white;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+/* ================= CONTENT ================= */
+#contents {
+  width: 1200px;
+  margin: 50px auto 100px;
+  display: flex;
+  gap: 50px;
+}
+
+/* ================= MENU ================= */
+#menu {
+  width: 70%;
+}
+
+#menu h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#menu li {
+  width: 30%;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+}
+
+#menu img {
+  border-radius: 10px;
+}
+
+#menu figcaption {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.price {
+  display: block;
+  margin-top: 5px;
+  color: #a17c5e;
+}
+
+/* NEW ป้าย */
+#menu .new::before {
+  content: "NEW";
+  color: #fff;
+  background-color: #B01717;
+  padding: 8px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+#menu li:hover {
+  transform: scale(1.05);
+}
+
+#menu a:hover img {
+  opacity: 0.8;
+}
+
+/* ================= INFO ================= */
+#info {
+  width: 28%;
+  background-color: #f8f3f0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#info h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#info li {
+  margin-bottom: 10px;
+  border-bottom: 1px dashed #d0baa8;
+  padding-bottom: 10px;
+}
+
+#info span {
+  color: #5a412d;
+  font-weight: bold;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background-color: #5a412d;
+  padding: 20px;
+  color: white;
+}
+
+footer p {
+  text-align: center;
+}
+
+#footerInner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#footerInner ul {
+  display: flex;
+}
+
+#footerInner li {
+  margin-left: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 768px) {
+  #contents {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  #menu li {
+    width: 45%;
+  }
+
+  #info {
+    width: 100%;
+  }
+
+  #footerInner {
+    flex-direction: column;
+  }
+}
